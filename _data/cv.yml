@@ -4,15 +4,11 @@
     - name: Full Name
       value: Alberto Espinosa de los Monteros
     - name: Label
-      value: Computer Science Student
-    - name: Email
-      value: alberto.espinosa@colorado.edu
-    - name: Phone
-      value: +1 970 771 6665
+      value: Software Engineer
     - name: Summary
-      value: A passionate Computer Science student at the University of Colorado Boulder, specializing in software development, robotics, embedded systems, data science, and computer architecture. With a diverse skill set and hands-on project experience, I am eager to apply my knowledge in the professional world.
+      value: Software engineer focused on forward deployed and applied AI work.
     - name: Location
-      value: Boulder, Colorado, US
+      value: Denver, Colorado, US
 
 - title: Education
   type: time_table

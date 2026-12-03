@@ -2,15 +2,14 @@
 layout: about
 title: about
 permalink: /
-subtitle: <strong>Comp-Sci Undergrad Student</strong> @ <a href="https://www.colorado.edu/cs">University of Colorado Boulder</a> <br></br> <code>Dean’s List | BOLD Scholar | Summit Foundation & Ted Sizer Award Recipient</code><br> <br></br> <code>Software</code> | <code>Teamwork</code> | <code>Personal Growth</code> 
+subtitle: <strong>Software Engineer</strong> | Forward Deployed and Applied AI<br> <br></br> <code>Software</code> | <code>Teamwork</code> | <code>Personal Growth</code> 
 
 profile:
   align: right
   image: profile.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>alberto.espinosa@colorado.edu </p> 
-    <p>Boulder, CO 80303</p>
+    <p>Denver, CO</p>
 
 news: false # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
@@ -20,7 +19,7 @@ social: true # includes social icons at the bottom of the page
 ## Hi, I’m Alberto!
 
 
-I'm a **Computer Science student** at the <a href="https://www.colorado.edu/cs">University of Colorado Boulder</a>, graduating in **May 2025**, with minors in <a href="https://www.colorado.edu/business/academic-programs/minor-business">Business</a> and <a href="https://www.colorado.edu/academics/minor-computer-engineering">Computer Engineering</a>.
+I'm a **software engineer** focused on forward deployed and applied AI work. From July 2025 to November 2026 I worked at **Axiomera (formerly heyDonto)**, a healthcare data-integration platform, starting as a Junior Software Developer and finishing as an **Associate Forward Deployed Engineer**. I graduated from the <a href="https://www.colorado.edu/cs">University of Colorado Boulder</a> in **May 2025** with a BS in Computer Science and minors in <a href="https://www.colorado.edu/business/academic-programs/minor-business">Business</a> and <a href="https://www.colorado.edu/academics/minor-computer-engineering">Computer Engineering</a>.
 
 
 ### My Interests 
@@ -40,7 +39,7 @@ I'm a **Computer Science student** at the <a href="https://www.colorado.edu/cs">
 
 My <code>passion</code> lies in building systems that are **scalable**, **impactful**, and **reliable**. 
 
-I’m drawn to <code>solving complex problems</code> through thoughtful design and clean code, whether that’s developing full-stack applications, working close to the hardware, or leveraging data and machine learning to drive smart solutions. 
+I’m drawn to <code>solving complex problems</code> through thoughtful design and clean code, whether that’s building backend services and data pipelines, working close to the hardware, or leveraging data and machine learning to drive smart solutions. 
 
 I value systems that not only function well, but grow gracefully and make a <code>meaningful difference</code>.
 <br><br>

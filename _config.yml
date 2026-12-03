@@ -6,7 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Alberto
 middle_name:
 last_name: Espinosa
-email: alberto.espinosa@colorado.edu
+email: # removed: contact via LinkedIn
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Personal portfolio website based on [*folio](https://github.com/bogoli/-folio) design.
 footer_text: >
@@ -113,7 +113,7 @@ youtube_id: albertoespinosa7078 # your youtube channel id (youtube.com/@<youtube
 zotero_username: # your zotero username
 
 contact_note: >
-  Please feel free to contact me by email!
+  Reach me on LinkedIn.
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
