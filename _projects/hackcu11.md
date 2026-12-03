@@ -36,7 +36,7 @@ Designed to assist students and professionals during lectures and meetings, the 
 - Designed for speed and usability—end-to-end processing takes less than 10 seconds.
 - Simple and clean web interface for file upload and results display.
 - Supports .mp3 and .mp4 formats.
-<br><br>
+  <br><br>
 
 <div class="row">
   <div class="col-sm mt-2 mt-md-0">
@@ -49,7 +49,8 @@ Designed to assist students and professionals during lectures and meetings, the 
 <br><br>
 
 ---
-## My Focus 
+
+## My Focus
 
 I was responsible for **all back-end development** of the application.  
 This included designing and implementing the server-side logic for:
@@ -67,20 +68,20 @@ My focus was on making the system fast, stable, and easily extendable, with modu
 
 ## Technical Stack
 
-- **Frontend:** HTML, CSS, Bootstrap  
-- **Backend:** Python, Flask  
-- **AI/ML:** OpenAI Whisper (ASR), GPT-4 (NLP summarization)  
-- **Audio Processing:** Pydub, FFmpeg  
+- **Frontend:** HTML, CSS, Bootstrap
+- **Backend:** Python, Flask
+- **AI/ML:** OpenAI Whisper (ASR), GPT-4 (NLP summarization)
+- **Audio Processing:** Pydub, FFmpeg
 - **Deployment:** Replit, GitHub, Devpost
-<br><br>
+  <br><br>
 
 ---
 
 ## Live Demo and Code
 
-- [Devpost Project Page](https://devpost.com/software/take-a-note?ref_content=my-projects-tab&ref_feature=my_projects)  
-- [GitHub Repository](https://github.com/Ales4999/takeanote) 
-<br><br>
+- [Devpost Project Page](https://devpost.com/software/take-a-note?ref_content=my-projects-tab&ref_feature=my_projects)
+- [GitHub Repository](https://github.com/Ales4999/takeanote)
+  <br><br>
 
 ---
 
@@ -88,4 +89,3 @@ My focus was on making the system fast, stable, and easily extendable, with modu
 
 Take-a-Note was built in under 24 hours during HackCU11 as a proof-of-concept for real-time, AI-driven productivity tools.  
 The project demonstrated how integrating speech recognition with large language models can result in a powerful, accessible tool for summarizing dense content with minimal user effort.
-

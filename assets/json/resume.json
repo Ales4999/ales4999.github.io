@@ -1,26 +1,21 @@
 {
   "basics": {
     "name": "Alberto Espinosa de los Monteros",
-    "email": "alberto.espinosa@colorado.edu",
-    "phone": "+1 970 771 6665",
-    "summary": "Detail-oriented with a strong focus on software engineering and AI. Experienced in developing scalable, high-performance systems through full-stack development, API design, and machine learning integration. Passionate about writing clean, maintainable code and contributing to teams that build impactful, user-focused technology.",
+    "summary": "Software Engineer, Forward Deployed and Applied AI",
     "location": {
-      "city": "Boulder",
+      "city": "Denver",
       "region": "Colorado",
       "countryCode": "US"
     }
   },
   "education": [
     {
-      "institution": "The University of Colorado at Boulder",
-      "area": "Computer Science",
-      "studyType": "Bachelors of Science",
+      "institution": "University of Colorado Boulder",
+      "area": "Computer Science, minors in Business and Computer Engineering",
+      "studyType": "BS",
       "startDate": "2020-08-26",
       "endDate": "2025-05-01",
-      "courses": [
-        "Minor in Business",
-        "Minor in Computer Engineering"
-      ]
+      "courses": ["Minor in Business", "Minor in Computer Engineering"]
     }
   ],
   "awards": [
@@ -54,115 +49,96 @@
   ],
   "work": [
     {
-      "name": "Global Healthcare Exchange (GHX)",
-      "position": "Contract Software Engineer",
-      "url": "https://www.ghx.com",
-      "location": "Louisville, CO",
-      "startDate": "2024-08-01",
-      "endDate": "",
-      "summary": "Contracted to lead development of an AI-driven system combining rule-based logic and LLMs for medical product matching.",
+      "name": "Axiomera (formerly heyDonto)",
+      "position": "Associate Forward Deployed Engineer",
+      "location": "Remote",
+      "startDate": "2026-02-01",
+      "endDate": "2026-11-01",
       "highlights": [
-        "Built a hybrid Prolog + LLM product matching system to reduce manual review by over 25 hours/week.",
-        "Designed and maintained Python APIs for real-time processing with SQL, Prolog, and OpenAI models.",
-        "Deployed the system on AWS EC2 using Docker and CI/CD pipelines with secure modular architecture."
+        "Enumerated 205 traceable requirements from the governing client spec across 7 reviewed documents and got 10 blocking questions answered in writing within a week.",
+        "Authored a phased scope proposal, signed by the client, that sequenced 205 requirements into three deliveries and set what shipped in each.",
+        "Triaged 11 client-reported issues: 4 became defects, 5 were agreed behavior and 2 were client-side or later-phase scope, each explained to the client.",
+        "Ran client reviews as primary technical contact from June to September 2026 and reconciled 16 open decisions against the written record, 11 adopted.",
+        "Fixed a controlled-substance schedule classification error and shipped it with other field-level fixes in a production release.",
+        "Assessed why an enterprise integration project was slipping and briefed the CEO and COO on its data, rules and infrastructure blockers.",
+        "Tested an agentic mapping pipeline as an end user each iteration and wrote the friction reports that fed its next refinements.",
+        "Drafted and presented the client-facing data persistence, tenant isolation and governance section live with the client, locking five sign-off decisions.",
+        "Tiered conflicting client requirements by source authority and wrote short rulings where documents disagreed on a scope boundary."
       ]
+    },
+    {
+      "name": "Axiomera (formerly heyDonto)",
+      "position": "Software Engineer I",
+      "location": "Remote",
+      "startDate": "2025-11-01",
+      "endDate": "2026-01-01",
+      "highlights": [
+        "Built supplier entity resolution with a fuzzy-matching crosswalk and standardized drug schedules and units of measure across multiple merged Python and JSONata pull requests.",
+        "Co-authored layered AI agent instructions, a shared CLAUDE.md across four repositories plus one per repo, covering navigation, hard rules, quality gates and conventions."
+      ]
+    },
+    {
+      "name": "Axiomera (formerly heyDonto)",
+      "position": "Junior Software Developer",
+      "location": "Remote",
+      "startDate": "2025-07-01",
+      "endDate": "2025-10-01",
+      "highlights": [
+        "Automated testing for a clinic data sync service with a 24-file pytest suite, typed test-data factories and a setup guide QA adopted."
+      ]
+    },
+    {
+      "name": "University of Colorado Boulder",
+      "position": "Learning Assistant, Computer Science",
+      "location": "Boulder, CO",
+      "startDate": "2021-08-01",
+      "endDate": "2021-12-01",
+      "highlights": ["Coached students in C++ debugging, algorithm optimization and memory management during office hours."]
     }
   ],
   "projects": [
     {
-      "name": "AI-Powered Summarizer (HackCU11)",
-      "url": "https://ales4999.github.io/projects/hackcu11/",
-      "position": "Full-Stack Developer",
-      "location": "Boulder, CO",
-      "startDate": "2025-03-01",
-      "endDate": "2025-03-02",
-      "summary": "Built a real-time lecture summarizer using Flask, OpenAI Whisper, and GPT-4 in 24 hours during HackCU11.",
+      "name": "GHX-sponsored senior capstone, University of Colorado Boulder",
+      "summary": "Team Lead and AI Backend Developer",
+      "startDate": "2024-08-01",
+      "endDate": "2025-05-01",
       "highlights": [
-        "Achieved 95%+ transcription and summarization accuracy.",
-        "Processed 25MB+ audio/video files in <10 seconds.",
-        "Engineered robust backend pipelines and UI for note review."
+        "Engineered LLM integrations with local LLaMA and the OpenAI API for a hybrid LLM and Prolog product-normalization prototype the sponsor accepted.",
+        "Coordinated a 7-person student team through a two-semester industry-sponsored capstone as team lead and primary sponsor contact."
       ]
     },
     {
-      "name": "AWS DeepRacer Autonomous Vehicle",
-      "url": "https://ales4999.github.io/projects/deepracer/",
-      "position": "Team member (team of 5), Advanced Robotics",
-      "location": "Boulder, CO",
+      "name": "AI-assisted engineering toolkit",
+      "highlights": [
+        "Built a private toolkit of 14 reusable Claude Code skills for task chartering, checkpointed handoffs, decision challenge and parallel worktree sessions, extending a workflow first used at work."
+      ]
+    },
+    {
+      "name": "Autonomous vehicle telemetry",
+      "highlights": [
+        "Built a real-time ROS 2 telemetry visualizer with lidar map, camera overlay and control graphs, used to tune a PID-controlled car. Team of 5."
+      ],
       "startDate": "2025-01-14",
-      "endDate": "2025-05-08",
-      "summary": "Team-built autonomous vehicle (Raspberry Pi 4, RPLiDAR, Pi Camera, ROS 2) using camera line following, stop-sign detection and PID control.",
-      "highlights": [
-        "Built the real-time ROS 2 telemetry visualizer (lidar map, camera line-detection overlay, throttle/steering, line-error graph) used to tune and debug the controller.",
-        "Team completed the camera line-following, stop-sign detection, two-controller (PID vs bang-bang) and visualizer challenges."
-      ]
+      "endDate": "2025-05-08"
     },
     {
-      "name": "Machine Learning for Disaster Relief in Python",
-      "url": "https://ales4999.github.io/projects/disaster/",
-      "position": "Lead Engineer",
-      "location": "Boulder, CO",
+      "name": "AI note-taking app",
+      "highlights": ["Delivered a HackCU 11 note-taking app integrating Whisper speech-to-text and GPT-4 with Python and Flask."],
+      "startDate": "2025-03-01",
+      "endDate": "2025-03-02"
+    },
+    {
+      "name": "Machine learning for disaster relief",
+      "highlights": [
+        "Compared Random Forest, Gradient Boosting and SVM classifiers with class balancing in a disaster-relief machine learning team project."
+      ],
       "startDate": "2024-08-23",
-      "endDate": "2024-12-16",
-      "summary": "To use historical disaster data from the EM-DAT database to predict at-risk regions and optimize disaster relief resource allocation. The project focused on analyzing disaster types, severity, and their impacts to guide data-driven decision-making.",
-      "highlights": [
-        "Built ML models (Random Forest, SVM, Gradient Boosting) to predict disaster severity with up to 69% accuracy.",
-        "Developed an end-to-end ETL pipeline with imputation, feature engineering, and class balancing; led model evaluation and comparative analysis across disaster types for resource allocation."
-      ]
+      "endDate": "2024-12-16"
     },
     {
-      "name": "STM32 Board Project in C++",
-      "url": "https://ales4999.github.io/projects/stm_board/",
-      "position": "Embedded Systems Engineer",
-      "location": "Boulder, CO",
-      "startDate": "2024-08-23",
-      "endDate": "2024-12-16",
-      "summary": "Developed a Tic-Tac-Toe game on the STM32F429i Discovery Board, integrating peripherals via HAL, external interrupts, and timers.",
+      "name": "Systems coursework",
       "highlights": [
-        "Designed an intuitive user interface for the game.",
-        "Created an AI opponent with RNG-based logic.",
-        "Optimized the system using STM32CubeIDE."
-      ]
-    },
-    {
-      "name": "UDP Client-Server Connection in C",
-      "url": "https://ales4999.github.io/projects/network/",
-      "position": "Systems Developer",
-      "location": "Boulder, CO",
-      "startDate": "2024-01-16",
-      "endDate": "2024-05-06",
-      "summary": "Developed a UDP-based client-server system replicating core FTP functionalities, enabling file management.",
-      "highlights": [
-        "Implemented reliable UDP communication with packet retransmission and error handling.",
-        "Optimized file transmission for large files."
-      ]
-    },
-    {
-      "name": "Distributed File System (DFS) in C++",
-      "url": "https://ales4999.github.io/projects/network/",
-      "position": "Systems Developer",
-      "location": "Boulder, CO",
-      "startDate": "2024-01-16",
-      "endDate": "2024-05-06",
-      "summary": "Developed a distributed file system (DFS) with redundancy for secure file storage across servers.",
-      "highlights": [
-        "Implemented file chunking and redundant storage for 100% file recovery.",
-        "Handled client-server communication for file upload/download with fault tolerance."
-      ]
-    },
-    {
-      "name": "Fully Autonomous Robot in Python",
-      "url": "https://ales4999.github.io/projects/tiago_sim/",
-      "position": "Software Engineer",
-      "location": "Boulder, CO",
-      "startDate": "2023-08-23",
-      "endDate": "2023-12-16",
-      "summary": "Programmed a TIAGo Robot to autonomously scan, map, and retrieve objects from a simulated 3D supermarket using LiDAR-based mapping.",
-      "highlights": [
-        "Achieved 90% accuracy in LiDAR-based mapping.",
-        "Developed a 2D map representation for navigation and path planning.",
-        "Implemented Color Blob Detection for object identification.",
-        "Applied RRT algorithm for optimal path computation.",
-        "Controlled the robot's arm using Inverse Kinematics for object retrieval."
+        "Implemented a distributed file system in C++, UDP file transfer, a multithreaded TCP web server in C, a RISC-V processor model and STM32 game."
       ]
     }
   ],
@@ -175,15 +151,6 @@
       "startDate": "2021-08-01",
       "endDate": "2022-05-15",
       "summary": "Demonstrated leadership, teamwork, and discipline as a committed player in Division 1 Rugby, contributing to both practice and game strategies. Played Outside Center (13) for 15s."
-    },
-    {
-      "organization": "University of Colorado Boulder",
-      "url": "https://www.colorado.edu/program/learningassistant/",
-      "position": "Learning Assistant",
-      "location": "Boulder, CO",
-      "startDate": "2021-08-01",
-      "endDate": "2022-05-08",
-      "summary": "Held weekly office hours (6 hrs/week) to provide academic support to peers, helping them understand challenging C++ topics. Facilitated collaborative learning and encouraged problem-solving by breaking down complex concepts."
     },
     {
       "organization": "Society of Hispanic Professional Engineers",
@@ -223,85 +190,50 @@
   ],
   "skills": [
     {
+      "name": "Applied AI",
+      "keywords": [
+        "Agentic Development with Claude Code",
+        "Prompt and Context Engineering",
+        "LLM Integration with OpenAI API and LLaMA",
+        "LLM Evaluation with F1 and Ground-truth Datasets",
+        "Cursor"
+      ]
+    },
+    {
+      "name": "Data Engineering",
+      "keywords": [
+        "Data Pipelines and ETL",
+        "Data Mapping and Transformation",
+        "Data Modeling and Validation",
+        "Entity Resolution and Fuzzy Matching",
+        "Data Quality Testing",
+        "SQL and PostgreSQL",
+        "Healthcare Data Standards with FHIR R4",
+        "JSONata"
+      ]
+    },
+    {
+      "name": "Software Engineering",
+      "keywords": [
+        "Python Backend Development with FastAPI and Pydantic",
+        "Test Automation with pytest",
+        "polyfactory and Playwright",
+        "Static Typing with mypy and Ruff",
+        "Code Review",
+        "Technical Documentation"
+      ]
+    },
+    {
+      "name": "Client Delivery",
+      "keywords": ["Technical Discovery", "Requirements Traceability", "Solution Scoping", "Root Cause Analysis", "Stakeholder Communication"]
+    },
+    {
+      "name": "Infrastructure and Tools",
+      "keywords": ["Docker", "Git and GitHub", "Jira", "GitHub Actions"]
+    },
+    {
       "name": "Languages",
-      "level": "",
-      "keywords": [
-        "C/C++ (Proficient)",
-        "Python (Proficient)",
-        "Java (Intermediate)",
-        "Scala (Intermediate)",
-        "Swift (Beginner)",
-        "Verilog (Beginner)"
-      ]
-    },
-    {
-      "name": "Web Development & Development Tools",
-      "level": "",
-      "keywords": [
-        "Languages & Frontend: HTML, CSS, JavaScript, React",
-        "Backend & Web Frameworks: Flask, Node.js, Express.js",
-        "API Development: RESTful APIs, GraphQL",
-        "Containerization & DevOps: Docker, Kubernetes, GitHub Actions (CI/CD)",
-        "Version Control: Git, GitHub",
-        "Cloud Platforms: AWS (EC2, S3, Lambda)",
-        "Testing: PyTest, Unit Testing, Integration",
-        "Authentication: OAuth2",
-        "Web Security: HTTPS, CORS, CSRF, XSS",
-        "Software Design: Object-Oriented Programming, Modular Architecture",
-        "Agile Practices: Scrum, Jira, Code Reviews",
-        "Performance: Caching, Load Balancing, Asynchronous Processing"
-      ]
-    },
-    {
-      "name": "Machine Learning, Analytics",
-      "level": "",
-      "keywords": [
-        "Machine Learning: TensorFlow, PyTorch, Scikit-learn",
-        "Data Analysis: Pandas, NumPy, Matplotlib, Seaborn",
-        "Natural Language Processing: OpenAI API",
-        "Computer Vision: OpenCV, YOLOv5",
-        "Data Processing: ETL, Data Cleaning, Feature Engineering",
-        "Statistical Analysis: Hypothesis Testing, Regression Analysis",
-        "Algorithms: KNN, SVM, Decision Trees, Random Forests, Neural Networks"
-      ]
-    },
-    {
-      "name": "Networking",
-      "level": "",
-      "keywords": [
-        "Protocols: TCP/IP, UDP, IPv4/IPv6, DNS, DHCP, NAT",
-        "Network Programming: Socket Programming (TCP/UDP), Multi-threaded Servers",
-        "Reliability Mechanisms: Packet Retransmission, Windowing, Congestion Control",
-        "Security: TLS, Encryption, Authentication",
-        "Systems & Architecture: LAN/WAN, Proxy Servers, Load Balancing",
-        "Tools & Concepts: Wireshark, Netcat, Port Scanning, Firewalls"
-      ]
-    },
-    {
-      "name": "Embedded & Robotics Frameworks",
-      "level": "Proificient",
-      "keywords": [
-        "Frameworks & Middleware: ROS, ROS2",
-        "Microcontrollers: STM32, ARM Cortex-M4",
-        "Sensors & Perception: LiDAR, IMU, GPS, RGB Cameras",
-        "Actuation: Servos, DC Motors, Relays",
-        "Control Systems: PID, Extended Kalman Filter (EKF)",
-        "Computer Vision: OpenCV, TensorFlow",
-        "Machine Learning Integration: TensorFlow, PyTorch",
-        "Autonomy: SLAM (EKF-SLAM), Path Planning (A*, RRT*)",
-        "Communication Protocols: UART, SPI, I2C"
-      ]
-    },
-    {
-      "name": "Databese Management",
-      "level": "Proificient",
-      "keywords": [
-        "SQL (MySQL, PostgreSQL)",
-        "NoSQL (MongoDB, Cassandra)",
-        "Distributed Databases (Cassandra, CockroachDB)",
-        "Data Visualization (Tableau, Power BI)",
-        "Data Security (Encryption, Access Control)"
-      ]
+      "keywords": ["Python", "SQL", "C++", "C", "JavaScript", "Java"]
     }
   ]
 }

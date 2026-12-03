@@ -10,12 +10,12 @@ category: School
 ## Project Overview
 
 This project showcases a full implementation of the classic **Tic-Tac-Toe game** on the **STM32F429i Discovery Board**.  
-Built as the final project for *ECEN 2370 – Embedded Systems*, the goal was to integrate multiple peripherals and concepts learned throughout the course, including interrupts, timers, and RNG.
+Built as the final project for _ECEN 2370 – Embedded Systems_, the goal was to integrate multiple peripherals and concepts learned throughout the course, including interrupts, timers, and RNG.
 
 The game features **two modes** (single player and multiplayer), a clean **LCD-based UI**, and an AI opponent driven by pseudo-random logic. It also tracks wins, losses, and elapsed game time — offering a complete and interactive embedded experience.
 <br><br>
 
---- 
+---
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -29,7 +29,6 @@ The game features **two modes** (single player and multiplayer), a clean **LCD-b
     A responsive, real-time game implemented entirely through embedded C and STM32 HAL.
 </div>
 <br><br>
-
 
 ---
 
@@ -72,6 +71,7 @@ The game features **two modes** (single player and multiplayer), a clean **LCD-b
 <br><br>
 
 ---
+
 <div class="key-features mt-4"> 
     <h3>Key Features</h3> 
     <ul> 
@@ -84,16 +84,19 @@ The game features **two modes** (single player and multiplayer), a clean **LCD-b
 <br><br>
 
 ---
+
 ## Technical Stack
-- **Hardware:** STM32F429i Discovery Board  
-- **Language:** C (Embedded C)  
-- **Framework:** STM32CubeIDE, STM32 HAL (Hardware Abstraction Layer)  
-- **Concepts:** Timers, RNG, External Interrupts, FSMs  
-- **Display Interface:** LCD display via memory-mapped I/O  
+
+- **Hardware:** STM32F429i Discovery Board
+- **Language:** C (Embedded C)
+- **Framework:** STM32CubeIDE, STM32 HAL (Hardware Abstraction Layer)
+- **Concepts:** Timers, RNG, External Interrupts, FSMs
+- **Display Interface:** LCD display via memory-mapped I/O
 - **Tools:** STM32CubeMX, JTAG Debugger, Logic Analyzer (for testing input timing)
-<br><br>
+  <br><br>
 
 ---
+
 ## Project Documentation
 
 <div class="project-pdf mt-4">
