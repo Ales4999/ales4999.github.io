@@ -30,6 +30,7 @@ It covered system vulnerabilities, web-based attacks, cryptographic protocols, a
 
 - **Web Security Vulnerabilities**  
   Investigated a range of web-based threats including:
+
   - **Cross-Site Scripting (XSS)**: Reflected, stored, and DOM-based variants.
   - **SQL Injection**: Manipulating database queries through unsanitized input.
   - **Cross-Site Request Forgery (CSRF)**: Exploiting trust in the authenticated user.
@@ -40,11 +41,12 @@ It covered system vulnerabilities, web-based attacks, cryptographic protocols, a
 
 - **Software Vulnerabilities & Exploitation**  
   Covered low-level software bugs and how they are exploited, including:
+
   - **Buffer overflows**
   - **Format string vulnerabilities**
   - **Race conditions**
   - **Improper error handling**
-  Emphasis was placed on writing secure C code and analyzing real-world exploits.
+    Emphasis was placed on writing secure C code and analyzing real-world exploits.
 
 - **Threat Modeling and Security Audits**  
   Learned structured techniques for identifying and prioritizing risks in systems. Practiced modeling attack vectors, estimating impact, and identifying weak points during software design and review.
@@ -52,35 +54,37 @@ It covered system vulnerabilities, web-based attacks, cryptographic protocols, a
 - **Ethical Hacking & Responsible Disclosure**  
   Discussed the role of ethical hackers, how bug bounty programs work, and the legal/ethical boundaries of penetration testing. Emphasized responsible communication of vulnerabilities and coordination with vendors.
 
-
 ---
 
 ## Key Projects
 
-### Lab 4: Cross-Site Scripting (XSS)  
-- Analyzed and exploited multiple levels of XSS vulnerabilities in a test e-commerce site.  
-- Bypassed defenses such as tag filtering and input sanitization.  
-- Demonstrated both **reflected** and **stored XSS** by injecting JavaScript payloads to perform unauthorized actions.  
+### Lab 4: Cross-Site Scripting (XSS)
+
+- Analyzed and exploited multiple levels of XSS vulnerabilities in a test e-commerce site.
+- Bypassed defenses such as tag filtering and input sanitization.
+- Demonstrated both **reflected** and **stored XSS** by injecting JavaScript payloads to perform unauthorized actions.
 - Learned how real-world flaws are introduced and how to properly sanitize user input.
 
-### Lab 5: Server-Side Injection  
-- Performed a series of **SQL injection attacks** against a vulnerable MariaDB-powered website.  
-- Bypassed login authentication, extracted admin credentials, and queried credit card data.  
-- Explored **PHP injection** to gain file system access and execute code on the server.  
+### Lab 5: Server-Side Injection
+
+- Performed a series of **SQL injection attacks** against a vulnerable MariaDB-powered website.
+- Bypassed login authentication, extracted admin credentials, and queried credit card data.
+- Explored **PHP injection** to gain file system access and execute code on the server.
 - Gained practical insight into how unvalidated input can escalate into full system compromise.
 
-### Lab 6: Bug Bounty Report  
-- Participated in a mock **bug bounty challenge**, selecting a real-world or personal site for testing.  
-- Used tools like **Burp Suite** to probe for input sanitization, XSS, and CSRF vulnerabilities.  
+### Lab 6: Bug Bounty Report
+
+- Participated in a mock **bug bounty challenge**, selecting a real-world or personal site for testing.
+- Used tools like **Burp Suite** to probe for input sanitization, XSS, and CSRF vulnerabilities.
 - Practiced **safe and ethical penetration testing** by adhering to public program scopes and creating a formal security report.
 
 ---
 
 ## Tools & Skills Gained
 
-- Programming: C, Python, Bash  
-- Tools: Wireshark, Burp Suite, GDB, MariaDB sandbox  
-- Skills: SQL injection, XSS exploitation, vulnerability discovery, ethical disclosure  
+- Programming: C, Python, Bash
+- Tools: Wireshark, Burp Suite, GDB, MariaDB sandbox
+- Skills: SQL injection, XSS exploitation, vulnerability discovery, ethical disclosure
 - Concepts: Threat modeling, secure software design, real-world attack mitigation
 
 ---

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Automonmous Robot Manipulator
-description: CSCI3302 Final project 
+description: CSCI3302 Final project
 img: assets/img//tiago/tiago.png
 importance: 4
 category: School
@@ -33,10 +33,10 @@ The core focus was on developing robust autonomy using **LiDAR-based SLAM**, **R
 
 ## Key Features
 
-- Developed a **2D occupancy map** of the supermarket using LiDAR for precise localization and navigation.  
-- Implemented **Color Blob Detection** via OpenCV to identify and localize shelf items visually.  
-- Used the **RRT (Rapidly-exploring Random Tree) algorithm** to compute efficient, collision-free paths in dynamic environments.  
-- Applied **Inverse Kinematics** to control the robot’s 6-DOF arm for object manipulation in Cartesian space.  
+- Developed a **2D occupancy map** of the supermarket using LiDAR for precise localization and navigation.
+- Implemented **Color Blob Detection** via OpenCV to identify and localize shelf items visually.
+- Used the **RRT (Rapidly-exploring Random Tree) algorithm** to compute efficient, collision-free paths in dynamic environments.
+- Applied **Inverse Kinematics** to control the robot’s 6-DOF arm for object manipulation in Cartesian space.
 - Integrated **perception, planning, and control** into a cohesive behavior tree for full autonomy.
 
 ---
@@ -51,6 +51,7 @@ The core focus was on developing robust autonomy using **LiDAR-based SLAM**, **R
 </div>
 
 ---
+
 ## Project Demo
 
 Watch the full demonstration below:
@@ -69,12 +70,11 @@ Watch the full demonstration below:
 
 - **Languages:** Python, Bash
 - **Libraries & Tools:** ROS2, Webots, OpenCV, NumPy
-- **Concepts:** SLAM, RRT*, Inverse Kinematics, Sensor Fusion, Behavior Trees
+- **Concepts:** SLAM, RRT\*, Inverse Kinematics, Sensor Fusion, Behavior Trees
 
 ---
 
 ## Project Repository
 
 <div class="project-repo mt-4">
-  <p>View the full code and documentation for this project on <a href="https://github.com/Ales4999/CSCI3302_LabTeam" target="_blank">GitHub</a>.</p>
 </div>

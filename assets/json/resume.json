@@ -15,10 +15,7 @@
       "studyType": "BS",
       "startDate": "2020-08-26",
       "endDate": "2025-05-01",
-      "courses": [
-        "Minor in Business",
-        "Minor in Computer Engineering"
-      ]
+      "courses": ["Minor in Business", "Minor in Computer Engineering"]
     }
   ],
   "awards": [
@@ -96,9 +93,7 @@
       "location": "Boulder, CO",
       "startDate": "2021-08-01",
       "endDate": "2021-12-01",
-      "highlights": [
-        "Coached students in C++ debugging, algorithm optimization and memory management during office hours."
-      ]
+      "highlights": ["Coached students in C++ debugging, algorithm optimization and memory management during office hours."]
     }
   ],
   "projects": [
@@ -128,9 +123,7 @@
     },
     {
       "name": "AI note-taking app",
-      "highlights": [
-        "Delivered a HackCU 11 note-taking app integrating Whisper speech-to-text and GPT-4 with Python and Flask."
-      ],
+      "highlights": ["Delivered a HackCU 11 note-taking app integrating Whisper speech-to-text and GPT-4 with Python and Flask."],
       "startDate": "2025-03-01",
       "endDate": "2025-03-02"
     },
@@ -232,33 +225,15 @@
     },
     {
       "name": "Client Delivery",
-      "keywords": [
-        "Technical Discovery",
-        "Requirements Traceability",
-        "Solution Scoping",
-        "Root Cause Analysis",
-        "Stakeholder Communication"
-      ]
+      "keywords": ["Technical Discovery", "Requirements Traceability", "Solution Scoping", "Root Cause Analysis", "Stakeholder Communication"]
     },
     {
       "name": "Infrastructure and Tools",
-      "keywords": [
-        "Docker",
-        "Git and GitHub",
-        "Jira",
-        "GitHub Actions"
-      ]
+      "keywords": ["Docker", "Git and GitHub", "Jira", "GitHub Actions"]
     },
     {
       "name": "Languages",
-      "keywords": [
-        "Python",
-        "SQL",
-        "C++",
-        "C",
-        "JavaScript",
-        "Java"
-      ]
+      "keywords": ["Python", "SQL", "C++", "C", "JavaScript", "Java"]
     }
   ]
 }

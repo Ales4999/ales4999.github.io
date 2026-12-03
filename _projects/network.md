@@ -79,11 +79,11 @@ These projects span C and C++ implementations and cover a wide range of communic
 
 ## Technical Focus Areas
 
-- **Networking Protocols:** TCP, UDP, Stop-and-Wait, Windowing, ACKs  
-- **Server Architecture:** Multi-threaded design, client management, request parsing  
-- **Distributed Systems:** Fault tolerance, file replication, redundancy  
-- **Proxy & Caching:** HTTP filtering, content transformation, latency reduction  
-- **Computer Architecture:** ISA modeling, pipelining, forwarding, cycle accuracy  
+- **Networking Protocols:** TCP, UDP, Stop-and-Wait, Windowing, ACKs
+- **Server Architecture:** Multi-threaded design, client management, request parsing
+- **Distributed Systems:** Fault tolerance, file replication, redundancy
+- **Proxy & Caching:** HTTP filtering, content transformation, latency reduction
+- **Computer Architecture:** ISA modeling, pipelining, forwarding, cycle accuracy
 - **Languages & Tools:** C, C++, CodAL, Sockets, Threads, Git, Make
 
 ---

@@ -34,10 +34,10 @@ The dataset, sourced from Kaggle, was analyzed to uncover trends in behavior, wi
 
 ## Key Features
 
-- Performed **data cleaning and preprocessing** to prepare the dataset for analysis.  
-- Conducted both **univariate** and **multivariate** analysis to examine the relationships between variables.  
-- Used Python libraries like **NumPy**, **Pandas**, **Seaborn**, and **Matplotlib** to create insightful visualizations.  
-- Derived meaningful **statistical insights** about smoking behavior using measures of central tendency and dispersion.  
+- Performed **data cleaning and preprocessing** to prepare the dataset for analysis.
+- Conducted both **univariate** and **multivariate** analysis to examine the relationships between variables.
+- Used Python libraries like **NumPy**, **Pandas**, **Seaborn**, and **Matplotlib** to create insightful visualizations.
+- Derived meaningful **statistical insights** about smoking behavior using measures of central tendency and dispersion.
 
 ---
 
@@ -62,13 +62,13 @@ The dataset, sourced from Kaggle, was analyzed to uncover trends in behavior, wi
 
 ## Technical Stack
 
-- **Languages:** Python  
-- **Data Analysis:** Pandas, NumPy  
-- **Visualization:** Seaborn, Matplotlib  
-- **Statistical Techniques:** Descriptive statistics, Univariate & Multivariate Analysis  
+- **Languages:** Python
+- **Data Analysis:** Pandas, NumPy
+- **Visualization:** Seaborn, Matplotlib
+- **Statistical Techniques:** Descriptive statistics, Univariate & Multivariate Analysis
 - **Tools:** Jupyter Notebook, VS Code, Git
 
---- 
+---
 
 ## Project Demo
 

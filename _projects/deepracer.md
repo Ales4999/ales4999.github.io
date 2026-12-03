@@ -20,6 +20,7 @@ We deliberately kept the design simple. Instead of computationally heavy methods
 ## My role
 
 I built the **telemetry visualizer**: a ROS 2 node that subscribes to the robot's topics and draws a live dashboard with:
+
 - the lidar point map around the robot
 - the camera feed with the line-detection overlay
 - throttle and steering commands

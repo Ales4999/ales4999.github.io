@@ -37,6 +37,7 @@ This isn’t just a timeline of stats and awards — it’s a reflection of how 
 <br><br>
 
 ---
+
 ## Bucaneros de Satélite: Where It All Began
 
 <div class="row">
@@ -54,7 +55,7 @@ This isn’t just a timeline of stats and awards — it’s a reflection of how 
     I started playing football when I was just 8 years of age. I got the opportunity to keep playing every single year of my life until I turned 18 and finished highschool. 
 </div>
 
-My foundation as both a player and a person was built at<a href="http://www.bucaneros.com.mx/" > Bucaneros de Satélite </a>, where I played for 6 formative years.  
+My foundation as both a player and a person was built at<a href="http://www.bucaneros.com.mx/" > Bucaneros de Satélite </a>, where I played for 6 formative years.
 
 During that time, I was part of **three championship-winning teams**, with the final season being especially meaningful — I had the honor of leading the team as **captain** before moving to Colorado to continue my studies.
 
@@ -79,7 +80,7 @@ During that time, I was part of **three championship-winning teams**, with the f
 
 ## U-15 National Representation
 
-I had the honor of being selected for the **U-15 all-star team**, representing both my **league and state** at the national level.  
+I had the honor of being selected for the **U-15 all-star team**, representing both my **league and state** at the national level.
 
 We competed against top teams from across Mexico — an unforgettable experience that deepened my love for the game and taught me how to perform under pressure on a bigger stage.
 
@@ -99,6 +100,7 @@ We competed against top teams from across Mexico — an unforgettable experience
 </div>
 
 ---
+
 <br><br>
 
 ## International Game vs. Team USA
@@ -125,18 +127,18 @@ After a competitive tryout process, I earned my place on the team. Representing 
     In this game against the US, I played as an outside linebacker. It was played in San Diego. 
 </div>
 
---- 
+---
+
 <br><br>
 
 ## Summit Tigers: A New Chapter in Colorado
 
-The final chapter of my football journey took place in **Colorado**, where I finished my last two years of high school and joined the [**Summit Tigers Football**](https://www.maxpreps.com/co/frisco/summit-tigers/football/) team.  
+The final chapter of my football journey took place in **Colorado**, where I finished my last two years of high school and joined the [**Summit Tigers Football**](https://www.maxpreps.com/co/frisco/summit-tigers/football/) team.
 
 Although I was still adjusting to a new language and culture, the team quickly became a source of **belonging and brotherhood**.  
 Through shared effort, early mornings, and late-night practices, I built deep connections — and in my senior year, I was humbled to be named **team captain**, a recognition that meant the world to me.
 
 It was the perfect closing chapter to a decade-long journey in football — one marked by growth, resilience, and the unspoken bond that only the sport can
-
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -154,6 +156,7 @@ It was the perfect closing chapter to a decade-long journey in football — one 
 </div>
 
 ---
+
 <br><br>
 
 ## Final Reflections
